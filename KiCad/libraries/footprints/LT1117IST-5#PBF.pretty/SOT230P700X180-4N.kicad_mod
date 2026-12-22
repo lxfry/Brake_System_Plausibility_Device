@@ -1,0 +1,242 @@
+(footprint "SOT230P700X180-4N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ST Package 3-Lead Plastic SOT-223_")
+	(property "Reference" "REF**"
+		(at 0 4.25 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "00575718-2829-4c56-aa3a-12771d67bdce")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "SOT230P700X180-4N"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b0a081cf-73ca-4af6-a21a-77a51b35e8d2")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/1117fd.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6cd81f8d-b12c-4dfe-81a5-527e1296c116")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "800mA Low-Dropout Linear Regulator, 5.0V fixed output, SOT-223/TO-263"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44a95fbe-85a7-480c-bd61-cc8fb00aa542")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "SOT?223* TO?263*")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.025 -3.125)
+		(end -2.675 -3.125)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "536207dd-5516-4bf0-b646-9830276f224b")
+	)
+	(fp_line
+		(start -1.752 -3.252)
+		(end 1.752 -3.252)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c46c945c-a75d-40bf-8b67-a0df5d648100")
+	)
+	(fp_line
+		(start -1.752 3.252)
+		(end -1.752 -3.252)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3fc573c8-c163-4138-a0d2-adb61fb4000e")
+	)
+	(fp_line
+		(start 1.752 -3.252)
+		(end 1.752 3.252)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca021030-6bdb-4920-8df1-0b971a53798c")
+	)
+	(fp_line
+		(start 1.752 3.252)
+		(end -1.752 3.252)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc133d96-57fa-4337-865e-1c7a5d34d5c6")
+	)
+	(fp_line
+		(start -4.275 -3.605)
+		(end 4.275 -3.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a4885e0-ce12-4e20-b47d-fadc2974c73a")
+	)
+	(fp_line
+		(start -4.275 3.605)
+		(end -4.275 -3.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "45411968-1341-4726-aec7-e7a341588161")
+	)
+	(fp_line
+		(start -1.752 -3.252)
+		(end 1.752 -3.252)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b74b7fd-532e-471d-a3f1-6405a9a3ad4e")
+	)
+	(fp_line
+		(start -1.752 -0.952)
+		(end 0.548 -3.252)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e7c3096-66da-4ef7-b95e-67f6f59fbe13")
+	)
+	(fp_line
+		(start -1.752 3.252)
+		(end -1.752 -3.252)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eae414d3-78d7-4bba-9d5f-c0d63f98b516")
+	)
+	(fp_line
+		(start 1.752 -3.252)
+		(end 1.752 3.252)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03da9bd2-b1af-40c4-9b24-b2b156c6716d")
+	)
+	(fp_line
+		(start 1.752 3.252)
+		(end -1.752 3.252)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ae670825-4cc9-4891-9d13-36f2b0323cbd")
+	)
+	(fp_line
+		(start 4.275 -3.605)
+		(end 4.275 3.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "12d2d0fc-db7d-4b11-9f3b-0dcc684247b5")
+	)
+	(fp_line
+		(start 4.275 3.605)
+		(end -4.275 3.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad47e63c-1abc-48b8-b3ac-8f005d86aed5")
+	)
+	(pad "" smd rect
+		(at 3.35 0 90)
+		(size 3.25 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "d7e8aa8c-9328-48e8-96ed-c494a16f9c78")
+	)
+	(pad "1" smd rect
+		(at -3.35 -2.3)
+		(size 1.35 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3fa08609-b341-4e5d-ba9c-cdc8f360a450")
+	)
+	(pad "2" smd rect
+		(at -3.35 0)
+		(size 1.35 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "401b9cdd-69bb-42c2-9274-9ad6823430fd")
+	)
+	(pad "3" smd rect
+		(at -3.35 2.3)
+		(size 1.35 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "6fe4571c-cc16-442f-a7d0-6199e4f7388b")
+	)
+	(embedded_fonts no)
+	(attr smd)
+	(model "${KIPRJMOD}/libraries/3dmodels/LT1117IST-5#PBF.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

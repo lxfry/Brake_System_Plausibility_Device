@@ -1,0 +1,270 @@
+(footprint "LT3015IQ25PBF"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Q Package 5-Lead Plastic DD Pak (Reference LTC DWG # 05-08-1461 Rev F)_2025-5")
+	(property "Reference" "REF**"
+		(at -6.346 -2.904 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "df77b7e0-eaf3-45e8-97c6-8d23bfb0e6f4")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "LT3015IQ25PBF"
+		(at 0 -0.19 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "29895ad4-a5fb-465a-bfdf-844a8c3313f6")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/1963aff.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "957159d6-bc9b-41fd-af5c-19793e13fb69")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "1.5A, Adjustable, Low Noise, Linear Voltage Regulator, TO-263-5"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7bdc2ceb-02ef-47cd-94f5-25ad235e98a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "TO*263*")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.112 1.904)
+		(end -5.112 2.794)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a7c092e-8750-42d8-8ba6-6f327afdd811")
+	)
+	(fp_line
+		(start -5.112 2.794)
+		(end 5.112 2.794)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0761581d-9e0b-482c-9517-6652c8cb3d63")
+	)
+	(fp_line
+		(start -3.404 7.7)
+		(end -3.404 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e60a363-ffb1-4a28-abf4-89904eeee815")
+	)
+	(fp_line
+		(start -3.404 7.8)
+		(end -3.404 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ea4a998-0c1b-4c0a-b4c0-e30dc066c77d")
+	)
+	(fp_line
+		(start 5.112 2.794)
+		(end 5.112 1.904)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8dfb03a6-6b36-445a-a73d-24f68d1f0295")
+	)
+	(fp_arc
+		(start -3.404 7.7)
+		(mid -3.354 7.75)
+		(end -3.404 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ee40c5b-3e2e-4064-a441-5df38086da1c")
+	)
+	(fp_arc
+		(start -3.404 7.8)
+		(mid -3.454 7.75)
+		(end -3.404 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ff34ba26-7c8a-401b-9dc0-72550b3df693")
+	)
+	(fp_line
+		(start -6.334 -8.62)
+		(end 6.334 -8.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "84f232e0-abac-41fb-9fcb-b4ca28d8f40e")
+	)
+	(fp_line
+		(start -6.334 8.239)
+		(end -6.334 -8.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "faa95231-18a8-4548-b89c-b654ae99e86a")
+	)
+	(fp_line
+		(start -5.112 -6.096)
+		(end 5.112 -6.096)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "221bc663-5485-42e9-9ba7-d407c19d0009")
+	)
+	(fp_line
+		(start -5.112 2.794)
+		(end -5.112 -6.096)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d75feea3-36b6-4ddc-a758-3755c313b349")
+	)
+	(fp_line
+		(start 5.112 -6.096)
+		(end 5.112 2.794)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "860c9a71-bcc7-433e-b913-874b31276034")
+	)
+	(fp_line
+		(start 5.112 2.794)
+		(end -5.112 2.794)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c3ef1296-0777-4b86-83dd-c4bf8c44b1ca")
+	)
+	(fp_line
+		(start 6.334 -8.62)
+		(end 6.334 8.239)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4829a209-becf-4bbc-8f3a-e48161c05158")
+	)
+	(fp_line
+		(start 6.334 8.239)
+		(end -6.334 8.239)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "367b317c-a02f-4211-b97e-d8c5fa113022")
+	)
+	(pad "" smd rect
+		(at 0 -3.175)
+		(size 10.668 8.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "4ed00a7c-7caa-4b73-9595-32dfb3e2d700")
+	)
+	(pad "1" smd rect
+		(at -3.404 6.096 90)
+		(size 2.286 1.067)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "5167c150-ffe9-4e11-816e-32c2b0d45325")
+	)
+	(pad "2" smd rect
+		(at -1.702 6.096 90)
+		(size 2.286 1.067)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "2b296c47-9852-420f-b8f2-d60e13b66c02")
+	)
+	(pad "3" smd rect
+		(at 0 6.096 90)
+		(size 2.286 1.067)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "3f9cf58c-b0d0-4a05-a590-f78166bde4c8")
+	)
+	(pad "4" smd rect
+		(at 1.702 6.096 90)
+		(size 2.286 1.067)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "117a2769-f71f-4387-8296-e59f2f4e4a15")
+	)
+	(pad "5" smd rect
+		(at 3.404 6.096 90)
+		(size 2.286 1.067)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "ae2c033a-8d0a-4d65-ba80-5238b7cb27e3")
+	)
+	(embedded_fonts no)
+	(attr smd)
+	(model "${KIPRJMOD}/libraries/3dmodels/LT1963AEQ#PBF.stp"
+		(offset
+			(xyz 0 -3 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

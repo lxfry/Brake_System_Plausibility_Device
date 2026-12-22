@@ -1,0 +1,465 @@
+(footprint "214450574"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2-1445057-4")
+	(property "Reference" "REF**"
+		(at 7.75 -3.75 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "899f9d8c-8154-4c7e-bd97-e0bec0cea3b9")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "214450574"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "48b6dccd-dd46-4ba5-8857-3353f11c53d9")
+		(effects
+			(font
+				(size 1.1684 1.1684)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f97273ed-0314-40c6-8956-01ac24c5343d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "MICRO MNL HDR ASSY S/ROW LF | TE Connectivity 2-1445100-3"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af67e8c0-50c6-4dfc-addc-c6ae5d9e43ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Comment" "2-1445100-3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99345ae3-8a62-4060-80ca-bd713ac055d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "TE Connectivity"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17ff89dd-6982-45a1-bc3c-faa90dcf6e23")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7efff42-285d-4141-933e-aa7b97acaa5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b12d1c0-a561-4218-8b6b-ead774800e81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/2-1445100-3/TE+Connectivity+AMP+Connectors/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1349d89d-96d4-44af-a0b5-32d1b3819a3c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "MANUFACTURER RECOMMENDATIONS"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88881ca1-cc5a-4619-8b78-bd6fb41d7589")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f340a652-9805-43f1-90a2-a36d9df5e317")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/2-1445100-3/TE+Connectivity+AMP+Connectors/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be0c1432-9922-4c97-ba02-055c8cc93b1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "2-1445100-3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94c9788c-a810-4a38-b42e-6a638fccbb8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=2227222&manufacturer=TE Connectivity&part_name=2-1445100-3&search_term=2-1445100-3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d733b4d-43e2-4527-bf92-e228bc0ed755")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e95d397-556f-45ff-aa87-2a30cf2d2987")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "TE CONNECTIVITY"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "acb696a1-de70-432f-92bc-037ace5e8749")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9 -2.74)
+		(end -6 -2.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef852c5e-ad82-483f-83b1-6b391e2fe0a4")
+	)
+	(fp_line
+		(start -9 -0.24)
+		(end -9 -2.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "36633fe7-a0e0-4051-ad9a-b33089daeb1e")
+	)
+	(fp_line
+		(start -9 2.76)
+		(end -9 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "defee9c7-3f99-410f-9f21-a9c6f1844e0c")
+	)
+	(fp_line
+		(start -9 5.5)
+		(end 8.135 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3063d845-eb24-4ed1-885c-ce03cf79ea76")
+	)
+	(fp_line
+		(start 4.467 -5.97)
+		(end 4.467 -5.97)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc7dd89a-f046-4bb2-bbfc-d23bf414f89b")
+	)
+	(fp_line
+		(start 4.667 -5.97)
+		(end 4.667 -5.97)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e5bb1ac2-2504-4eb5-898b-d804f8f24a11")
+	)
+	(fp_line
+		(start 6 -2.74)
+		(end 8.135 -2.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07b478e1-e0e8-4a4b-9994-2165bff7b492")
+	)
+	(fp_line
+		(start 8.135 -2.74)
+		(end 8.135 -0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0cc8840-4ae1-400a-8fb5-78750bc72ad8")
+	)
+	(fp_line
+		(start 8.135 5.5)
+		(end 8.135 2.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7ff22ce-8b04-44a9-93fa-71ddb2c6d8d8")
+	)
+	(fp_arc
+		(start 4.467 -5.97)
+		(mid 4.567 -6.07)
+		(end 4.667 -5.97)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6aab1afe-1f9a-40a4-adff-8a3962f055ff")
+	)
+	(fp_arc
+		(start 4.667 -5.97)
+		(mid 4.567 -5.87)
+		(end 4.467 -5.97)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ad91d0c-f076-4e26-baca-376beed85e93")
+	)
+	(fp_line
+		(start -10.85 -6.5)
+		(end 10.85 -6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "945473ad-907f-49e7-a504-539d4ccb45ec")
+	)
+	(fp_line
+		(start -10.85 6.5)
+		(end -10.85 -6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5957afe6-252d-4665-b40d-e4d18b753827")
+	)
+	(fp_line
+		(start -9 -2.74)
+		(end 8.135 -2.74)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "66aa7289-dccd-4399-95f6-cb67ca97d1b0")
+	)
+	(fp_line
+		(start -9 5.5)
+		(end -9 -2.74)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5082d966-0c26-44b2-83a0-90977c010c7a")
+	)
+	(fp_line
+		(start 8.135 -2.74)
+		(end 8.135 5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9d4642e9-8d28-4b6a-ad49-c251f26e8dd0")
+	)
+	(fp_line
+		(start 8.135 5.5)
+		(end -9 5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c1f077e-9097-4dcc-a16d-adf60b0c67bd")
+	)
+	(fp_line
+		(start 10.85 -6.5)
+		(end 10.85 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f1be802-1f3f-484e-8045-47c0326e8fc8")
+	)
+	(fp_line
+		(start 10.85 6.5)
+		(end -10.85 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71115853-cdd7-4f43-953c-9997709713e4")
+	)
+	(pad "" smd rect
+		(at -8.135 1.44)
+		(size 3.43 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "29d75518-ef7c-4507-a0ea-1871438c73a2")
+	)
+	(pad "" smd rect
+		(at 8.135 1.44)
+		(size 3.43 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "97e2ea79-47e4-4f18-a09a-789da940fafd")
+	)
+	(pad "1" smd rect
+		(at 4.5 -4.04 90)
+		(size 2.92 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "f6958709-ce87-4aeb-8153-e17c7dee39f1")
+	)
+	(pad "2" smd rect
+		(at 1.5 -4.04 90)
+		(size 2.92 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "f4d9b772-3054-4214-95d0-0997616e4250")
+	)
+	(pad "3" smd rect
+		(at -1.5 -4.04 90)
+		(size 2.92 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "7e2378bc-656c-44c5-90bf-045615488072")
+	)
+	(pad "4" smd rect
+		(at -4.5 -4.04 90)
+		(size 2.92 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "77dc9eb2-788a-4c11-a5b9-80c4848b05e2")
+	)
+	(embedded_fonts no)
+	(attr smd)
+	(model "${KIPRJMOD}/libraries/3dmodels/2-1445057-4.stp"
+		(offset
+			(xyz 0 -6 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

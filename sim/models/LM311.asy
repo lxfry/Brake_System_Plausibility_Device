@@ -1,0 +1,42 @@
+Version 4
+SymbolType CELL
+LINE Normal -32 32 -32 96
+LINE Normal -32 32 48 64
+LINE Normal -32 96 48 64
+LINE Normal -28 48 -20 48
+LINE Normal -28 80 -20 80
+LINE Normal -24 76 -24 84
+LINE Normal 0 32 0 45
+LINE Normal 0 96 0 83
+LINE Normal 48 64 54 64
+LINE Normal 54 52 54 76
+LINE Normal 54 57 64 48
+LINE Normal 64 48 64 32
+LINE Normal 54 71 64 80
+LINE Normal 64 80 64 96
+LINE Normal 6 46 14 46
+LINE Normal 10 42 10 50
+LINE Normal 6 82 14 82
+WINDOW 0 18 24 Left 2
+WINDOW 3 18 100 Left 2
+SYMATTR Prefix X
+SYMATTR Value LM311
+PIN -32 80 NONE 0
+PINATTR PinName In+
+PINATTR SpiceOrder 1
+PIN -32 48 NONE 0
+PINATTR PinName In-
+PINATTR SpiceOrder 2
+PIN 0 32 NONE 0
+PINATTR PinName V+
+PINATTR SpiceOrder 3
+PIN 0 96 NONE 0
+PINATTR PinName V-
+PINATTR SpiceOrder 4
+PIN 64 32 NONE 0
+PINATTR PinName Collector
+PINATTR SpiceOrder 5
+PIN 64 96 NONE 0
+PINATTR PinName Emitter
+PINATTR SpiceOrder 6
+
